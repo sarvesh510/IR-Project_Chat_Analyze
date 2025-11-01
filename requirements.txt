@@ -1,0 +1,17 @@
+whatstk
+pygeohash
+streamlit
+streamlit-extras
+streamlit-plotly-events
+streamlit-folium
+streamlit-analytics
+st-annotated-text
+folium
+googletrans==3.1.0a0
+emoji
+scikit-learn
+pandas==1.5.3
+nltk
+scipy==1.10.1
+gensim
+geopy
